@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#28265f">
+    <meta name="description" content="2026 Tsukuba Christmas Market 周遊謎解き企画のデジタルステッカー">
+    <title>きんいろのこぐま と ほしのないそら</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="config.js" defer></script>
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="event-heading">
+        <p class="event-heading__eyebrow">2026 Tsukuba Christmas Market</p>
+        <h1>きんいろのこぐま<br>と ほしのないそら</h1>
+      </header>
+
+      <section class="opening-stage" id="opening-stage" aria-label="ステッカーの開封">
+        <div class="sky-stars" id="sky-stars" aria-hidden="true"></div>
+        <p class="cut-guide" id="cut-guide">ここをなぞって開封</p>
+        <p class="secret-banner" id="secret-banner" aria-hidden="true">SECRET</p>
+
+        <div class="pack-scene" id="pack-scene">
+          <div class="pack-glow" aria-hidden="true"></div>
+          <div class="pack" id="pack" aria-hidden="true">
+            <div class="pack-body">
+              <span class="pack-star pack-star--one">★</span>
+              <span class="pack-star pack-star--two">✦</span>
+              <span class="pack-star pack-star--three">★</span>
+              <span class="pack-bear"></span>
+              <span class="pack-title">KOGUMA<br>FRIENDS</span>
+            </div>
+            <div class="pack-lip" id="pack-lip"><span>✦　★　✦</span></div>
+          </div>
+
+          <div class="cut-track" id="cut-track" role="button" tabindex="0" aria-label="左から右になぞって袋を開ける">
+            <span class="cut-track__dash" aria-hidden="true"></span>
+            <span class="cut-track__progress" id="cut-progress" aria-hidden="true"></span>
+            <span class="cut-track__scissors" aria-hidden="true">✂</span>
+          </div>
+
+        </div>
+
+        <figure class="revealed-sticker" id="revealed-sticker" aria-live="polite">
+          <div class="revealed-sticker__shell">
+            <img id="sticker-image" class="revealed-sticker__image" src="images/sticker_01.png" alt="きんいろのこぐま">
+            <span class="revealed-sticker__shine" aria-hidden="true"></span>
+            <span class="revealed-sticker__fold" aria-hidden="true"></span>
+          </div>
+        </figure>
+
+        <div class="spark-burst" id="spark-burst" aria-hidden="true"></div>
+
+        <div class="opening-copy" id="opening-copy" aria-live="polite">
+          <p class="opening-copy__clear">CLEAR！おめでとう！</p>
+          <p class="opening-copy__found">なかまをみつけた！</p>
+          <p class="opening-copy__name" id="result-name"></p>
+          <button class="save-button" id="save-image" type="button">画像を保存</button>
+          <p class="save-status" id="save-status" role="status" aria-live="polite"></p>
+        </div>
+        <button class="skip-button" id="skip-button" type="button" hidden>演出をスキップ</button>
+        <p class="cut-instruction" id="cut-instruction">点線にそって、指で左から右へなぞってね</p>
+        <p class="result-status" id="result-status" role="status"></p>
+      </section>
+
+      <footer class="story-note">
+        <p>消えてしまった星を探して、こぐまと一緒に街を巡ろう。</p>
+      </footer>
+    </main>
+  </body>
+</html>
